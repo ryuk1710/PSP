@@ -1,0 +1,32 @@
+package Juego1;
+
+import java.util.Scanner;
+
+public class mazmorras {
+
+	public static void operacionMazmorra() {
+		
+		Scanner sc = new Scanner(System.in);
+		String nombre1;
+		String nombre2;
+	
+
+		System.out.println("Dime el nombre de tu Personaje");
+		nombre1 = sc.nextLine();
+		System.out.println("Tu personaje " + nombre1 + " es un Guerrero");
+		
+
+		System.out.println("Dime el nombre de tu Personaje");
+		nombre2 = sc.nextLine();
+		System.out.println("Tu personaje " + nombre2 + " es un Mago");
+		
+		Personaje p1 = new Personaje(nombre1,"Guerrero");
+		
+		Personaje p2 = new Personaje(nombre2,"Mago");
+
+		
+	
+
+	}
+
+}

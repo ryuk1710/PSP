@@ -1,0 +1,29 @@
+package Juego1;
+
+import java.util.Scanner;
+
+public class Principal {
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int opc;
+		
+		
+		do {
+			System.out.println("      PSP ARCADE      " + "\n\n" + "1.Mazmorras" + "\n" + "2.Circuito de relevo" + "\n" + "0.Salir");
+			opc = sc.nextInt();
+			
+			switch (opc) {
+			case 1: {
+				
+			}
+			case 2:{
+				
+			}
+			default:
+				
+			}
+			
+		} while (opc != 0);
+	}
+
+}

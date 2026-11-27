@@ -1,0 +1,27 @@
+package Juego1;
+
+public class Personaje {
+
+	private String nombre;
+	private String tipo;
+	
+	public Personaje(String nombre,String tipo) {
+		this.nombre = nombre;
+		this.tipo = tipo;
+	}
+	
+//	Getter
+	public String getNombre() {
+		return nombre;
+	}
+	public String getTipo() {
+		return tipo;
+	}
+//	Setter
+	
+	public void setNombre(String nombre) {
+		this.nombre = nombre;
+	}public void setTipo(String tipo) {
+		this.tipo = tipo;
+	}
+}

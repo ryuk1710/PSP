@@ -1,0 +1,63 @@
+package Juego1;
+
+import java.util.Scanner;
+
+public class Principal {
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int opc;
+		
+		
+		do {
+			System.out.println("      PSP ARCADE      " + "\n\n" + "1.Mazmorras" + "\n" + "2.Circuito de relevo" + "\n" + "0.Salir");
+			opc = sc.nextInt();
+			
+			switch (opc) {
+			case 1: {
+				
+			}
+			case 2:{
+				
+			}
+			default:
+				if (opc == 0) {
+					break;
+					
+				}else {
+					System.out.println("Tienes q seleccionar una opcion entre 0 y 2");
+				}
+				
+			}
+			
+		} while (opc != 0);
+	}
+	
+	
+	
+	public static void operacionMazmorra() {
+		
+		Scanner sc = new Scanner(System.in);
+		String nombre1;
+		String nombre2;
+		String tipo;
+	
+
+		System.out.println("Dime el nombre de tu Personaje");
+		nombre1 = sc.nextLine();
+		System.out.println("Tu personaje " + nombre1 + " es un Guerrero");
+		
+
+		System.out.println("Dime el nombre de tu Personaje");
+		nombre2 = sc.nextLine();
+		System.out.println("Tu personaje " + nombre2 + " es un Mago");
+		
+		Personaje p1 = new Personaje(nombre1,"Guerrero");
+		
+		Personaje p2 = new Personaje(nombre2,"Mago");
+
+		
+	
+
+	}
+
+}
