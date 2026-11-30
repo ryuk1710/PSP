@@ -1,4 +1,4 @@
-package Juego1;
+package Juegos.Juego1;
 
 import java.util.Scanner;
 
@@ -32,18 +32,38 @@ public class mazmorras {
 		hilo2.start();
 		
 		while (hilo1.isAlive() || hilo2.isAlive()) {
+			while (hilo1.isAlive() || hilo2.isAlive()) {
+				System.out.println("ESTADO PERSONAJES");
+				System.out.println(p1.getNombre() + ": " + hilo1.getState());
+				System.out.println(p2.getNombre() + ": " + hilo2.getState());
+				try {
+					Thread.sleep(1000);
+				} catch (InterruptedException e) {
+					e.printStackTrace();
+				}
+			}
 			System.out.println("ESTADO PERSONAJES");
 			System.out.println(p1.getNombre() + ": " + hilo1.getState());
 			System.out.println(p2.getNombre() + ": " + hilo2.getState());
 		}
-		
+		try {
 		hilo1.join();
 		hilo2.join();
+		} catch (Exception e) {
+			e.printStackTrace();
+		}
+		
 		
 		System.out.println("Resultados");
-		System.out.println(p1.getNombre() + "ha tardado" + p1.getTiempo());
-	
-		sc.close();
+		System.out.println(p1.getNombre() + "ha tardado" + p1.getTiempoTotal());
+		System.out.println(p2.getNombre() + "ha tardado" + p2.getTiempoTotal());
+		
+		if (p1.getTiempoTotal()>p2.getTiempoTotal()) {
+			System.out.println(p1.getNombre() + " ha ganado la carrera!!!");
+		}else {
+			System.out.println(p2.getNombre() + " ha ganado la carrera!!!");
+		}
+		
 	}
 
 }

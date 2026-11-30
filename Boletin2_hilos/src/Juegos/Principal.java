@@ -1,16 +1,21 @@
-package Juego1;
+package Juegos;
 
 import java.util.Scanner;
 
-public class Principal implements Runnable {
-	public static void main(String[] args) {
+import Juegos.Juego1.mazmorras;
+import Juegos.Juego2.circuito;
+
+public class Principal {
+	public static void main(String[] args) throws InterruptedException {
 		Scanner sc = new Scanner(System.in);
+		
 		int opc;
 		
 		
 		do {
 			System.out.println("      PSP ARCADE      " + "\n\n" + "1.Mazmorras" + "\n" + "2.Circuito de relevo" + "\n" + "0.Salir");
 			opc = sc.nextInt();
+			sc.nextLine();
 			
 			switch (opc) {
 			case 1: {
@@ -31,12 +36,9 @@ public class Principal implements Runnable {
 			}
 			
 		} while (opc != 0);
+		sc.close();
 	}
 
-	@Override
-	public void run() {
-			
-	}
 	
 	
 	
