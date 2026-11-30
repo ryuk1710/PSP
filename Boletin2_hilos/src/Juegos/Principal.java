@@ -13,17 +13,18 @@ public class Principal {
 		
 		
 		do {
-			System.out.println("      PSP ARCADE      " + "\n\n" + "1.Mazmorras" + "\n" + "2.Circuito de relevo" + "\n" + "0.Salir");
+			System.out.println("_______ PSP ARCADE _______" + "\n\n" + "1.Mazmorras" + "\n" + "2.Circuito de relevo" + "\n" + "0.Salir");
 			opc = sc.nextInt();
 			sc.nextLine();
 			
 			switch (opc) {
 			case 1: {
 				mazmorras.operacionMazmorra();
+				break;
 			}
 			case 2:{
 				circuito.caosEnElCircuito();
-				
+				break;
 			}
 			default:
 				if (opc == 0) {

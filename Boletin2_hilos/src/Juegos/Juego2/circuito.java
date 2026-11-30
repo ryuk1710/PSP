@@ -52,9 +52,9 @@ public class circuito {
 		
 		tiempoFinal = coche1.getTiempoTotal()+coche2.getTiempoTotal()+coche3.getTiempoTotal();
 		if (tiempoFinal > 12000) {
-			System.out.println("Que lentorros!!");
+			System.out.println("La abuela ha cogido el coche?");
 		}else {
-			System.out.println("cachau rayo Macqueen!!");
+			System.out.println("Que velocidad!!, Se viene la 33??");
 		}
 		
 		

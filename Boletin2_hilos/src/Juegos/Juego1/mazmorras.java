@@ -55,8 +55,8 @@ public class mazmorras {
 		
 		
 		System.out.println("Resultados");
-		System.out.println(p1.getNombre() + "ha tardado" + p1.getTiempoTotal());
-		System.out.println(p2.getNombre() + "ha tardado" + p2.getTiempoTotal());
+		System.out.println(p1.getNombre() + " ha tardado " + p1.getTiempoTotal() + "ms");
+		System.out.println(p2.getNombre() + " ha tardado " + p2.getTiempoTotal() + "ms");
 		
 		if (p1.getTiempoTotal()>p2.getTiempoTotal()) {
 			System.out.println(p1.getNombre() + " ha ganado la carrera!!!");
